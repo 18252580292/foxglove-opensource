@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const settingsEditor: Partial<TypeOptions["resources"]["settingsEditor"]> = {
+export const settingsEditor = {
   clearSearch: "清空搜索",
   filterList: "过滤列表",
   filterListHelp: "按照可见性过滤列表",

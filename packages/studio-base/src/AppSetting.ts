@@ -23,6 +23,10 @@ export enum AppSetting {
   SHOW_OPEN_DIALOG_ON_STARTUP = "ui.open-dialog-startup",
   ENABLE_UNIFIED_NAVIGATION = "ui.new-app-menu",
 
+  // Telemetry (desktop compatibility)
+  CRASH_REPORTING_ENABLED = "telemetry.crashReportingEnabled",
+  TELEMETRY_ENABLED = "telemetry.telemetryEnabled",
+
   // Dev only
   ENABLE_LAYOUT_DEBUGGING = "enableLayoutDebugging",
 }

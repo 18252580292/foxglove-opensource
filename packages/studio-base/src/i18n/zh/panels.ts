@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const panels: Partial<TypeOptions["resources"]["panels"]> = {
+export const panels = {
   "3D": "三维",
   "3DPanelDescription": "在三维场景中显示标记、相机图像、网格、URDF 和其他内容。",
   callService: "调用服务",

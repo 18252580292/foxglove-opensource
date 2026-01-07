@@ -1,9 +1,12 @@
 {
   "name": "foxglove-studio",
   "version": "1.86.0-dev",
+  "productName": "Foxglove Studio",
+  "description": "Integrated robotics visualization and debugging.",
+  "productDescription": "Foxglove Studio is a highly customizable and extensible visualization and display tool for robotics.",
   "license": "MPL-2.0",
   "private": true,
-  "packageManager": "yarn@3.6.3",
+  "packageManager": "yarn@4.0.2+sha512.4e502bea682e7d8004561f916f1da2dfbe6f718024f6aa50bf8cd86f38ea3a94a7f1bf854a9ca666dd8eafcfb8d44baaa91bf5c7876e79a7aeac952c332f0e88",
   "repository": {
     "type": "git",
     "url": "https://github.com/foxglove/studio.git"
@@ -19,6 +22,11 @@
   "scripts": {
     "clean": "tsc --build --clean packages/**/tsconfig.json && rimraf .webpack */.webpack dist storybook-screenshots storybook-static",
     "build:packages": "tsc --build --verbose packages/**/tsconfig.json",
+    "desktop:build:dev": "webpack --mode development --progress --config desktop/webpack.config.ts",
+    "desktop:build:prod": "webpack --mode production --progress --config desktop/webpack.config.ts",
+    "desktop:serve": "webpack serve --mode development --progress --config desktop/webpack.config.ts",
+    "desktop:serve:quicklook": "webpack serve --mode development --progress --config desktop/webpack.quicklook.config.ts",
+    "desktop:start": "electron desktop/.webpack",
     "web:build:dev": "webpack --mode development --progress --config web/webpack.config.ts",
     "web:build:prod": "webpack --mode production --progress --config web/webpack.config.ts",
     "web:serve": "webpack serve --mode development --progress --config web/webpack.config.ts",
@@ -34,6 +42,11 @@
     "test:watch": "jest --watch",
     "test:web-integration": "jest --forceExit --projects  web/integration-test",
     "test:web-integration:local": "BASE_URL=\"http://localhost:8080/\" jest --forceExit --projects  web/integration-test",
+    "package:win": "yarn package --win",
+    "package:darwin": "yarn package --mac",
+    "package:linux": "yarn package --linux",
+    "package": "cross-env NODE_OPTIONS='-r ts-node/register' electron-builder build --config desktop/electronBuilderConfig.js --publish never",
+    "package:e2e": "yarn && yarn clean && yarn desktop:build:prod && yarn package",
     "release:bump-nightly-version": "node -r ts-node/register ./ci/bump-nightly-version.ts",
     "storybook": "storybook dev --port 9009 --config-dir .storybook",
     "storybook:build": "storybook build --config-dir .storybook --webpack-stats-json",
@@ -41,6 +54,7 @@
   },
   "workspaces": {
     "packages": [
+      "desktop",
       "packages/*",
       "packages/@types/*",
       "web",
@@ -80,6 +94,8 @@
     "babel-plugin-transform-import-meta": "2.2.1",
     "cross-env": "7.0.3",
     "depcheck": "1.4.7",
+    "electron": "25.5.0",
+    "electron-builder": "24.6.4",
     "eslint": "8.50.0",
     "eslint-config-prettier": "9.1.0",
     "eslint-import-resolver-webpack": "0.13.8",

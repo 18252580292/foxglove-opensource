@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const problemsList: Partial<TypeOptions["resources"]["problemsList"]> = {
+export const problemsList = {
   noDetailsProvided: "詳細は提供されていません",
   noProblemsFound: "問題は見つかりませんでした",
 };

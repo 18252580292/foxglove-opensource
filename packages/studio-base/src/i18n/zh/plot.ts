@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const plot: Partial<TypeOptions["resources"]["plot"]> = {
+export const plot = {
   accumulatedPath: "地址（累积）",
   addSeries: "添加数据系列",
   clickToAddASeries: undefined,

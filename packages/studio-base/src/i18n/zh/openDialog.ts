@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const openDialog: Partial<TypeOptions["resources"]["openDialog"]> = {
+export const openDialog = {
   canBeShared: "与队友分享数据文件、可视化布局和自定义扩展程序",
   collaborateTitle: "使用 Foxglove 数据平台加速开发",
   convenientWebInterface: "使用一个方便的网络界面，以闪电般的速度标记、搜索和检索数据",

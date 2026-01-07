@@ -2,9 +2,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, You can obtain one at http://mozilla.org/MPL/2.0/
 
-import { TypeOptions } from "i18next";
-
-export const desktopWindow: Partial<TypeOptions["resources"]["desktopWindow"]> = {
+export const desktopWindow = {
   advanced: "高度な設定",
   checkForUpdates: "更新を確認する…",
   edit: "編集",

@@ -10,6 +10,7 @@
 
 export { SharedRoot } from "./SharedRoot";
 export { StudioApp } from "./StudioApp";
+export { App } from "./App";
 export type { NetworkInterface, OsContext } from "./OsContext";
 export type {
   IAppConfiguration,
@@ -25,8 +26,13 @@ export { default as overwriteFetch } from "./util/overwriteFetch";
 export { default as waitForFonts } from "./util/waitForFonts";
 export { initI18n } from "./i18n";
 export type { ExtensionLoader } from "./services/ExtensionLoader";
+export { IdbExtensionLoader } from "./services/IdbExtensionLoader";
 export type { ExtensionInfo, ExtensionNamespace } from "./types/Extensions";
 export { AppSetting } from "./AppSetting";
+export type { INativeAppMenu, NativeAppMenuEvent } from "./context/NativeAppMenuContext";
+export type { INativeWindow, NativeWindowEvent } from "./context/NativeWindowContext";
+export { default as Ros1SocketDataSourceFactory } from "./dataSources/Ros1SocketDataSourceFactory";
+export { default as VelodyneDataSourceFactory } from "./dataSources/VelodyneDataSourceFactory";
 export { default as FoxgloveWebSocketDataSourceFactory } from "./dataSources/FoxgloveWebSocketDataSourceFactory";
 export { default as Ros1LocalBagDataSourceFactory } from "./dataSources/Ros1LocalBagDataSourceFactory";
 export { default as Ros2LocalBagDataSourceFactory } from "./dataSources/Ros2LocalBagDataSourceFactory";
